@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            color: inherit;
+            list-style: none;
+            text-decoration: none;
+
+        }
+
+
+        section {
+            margin: 50px auto;
+            width: 1100px;
+            padding: 5px;
+            box-shadow: 0px 0px 2px grey;
+        }
+
+        nav {
+            width: 1000px;
+            /* border: 2px solid green; */
+            margin: auto;
+            display: flex;
+            align-items: stretch;
+            justify-content: space-between;
+        }
+
+        .logo {
+            width: 200px;
+            height: 60px;
+        }
+
+        #main-menu {
+            width: 600px;
+            display: flex;
+            gap: 40px;
+            /* border: 2px solid red; */
+            position: relative;
+        }
+
+        #main-menu>li {
+            /* border: 2px solid red; */
+            display: flex;
+            align-items: center;
+        }
+
+        #main-menu>li>a:hover {
+            color: gold;
+            opacity: 1;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+
+        #main-menu>li:hover .mega-menu {
+            transform: scaleY(1);
+            opacity: 1;
+        }
+
+
+        .mega-menu {
+            transition: 1s;
+            transform: scaleY(0);
+            transform-origin: top;
+            box-shadow: 0px 0px 3px gray;
+            border-top: 2px solid gold;
+            flex-wrap: wrap;
+            position: absolute;
+            display: flex;
+            top: 100px;
+            padding: 10px;
+            gap: 10px;
+            left: 0;
+            justify-content: space-between;
+        }
+
+        .mega-menu div {
+            width: 100px;
+            gap: 20PX;
+            /* border: 2px solid red;/ */
+        }
+
+        .mega-menu h4 {
+            padding-bottom: 5px;
+            margin-bottom: 5px;
+            border-bottom: 2px solid red;
+            color: green;
+        }
+    </style>
+</head>
+
+<body>
+    <section>
+        <nav>
+            <div class="logo">
+                <img width="100%" height="100%"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNtHcf8iUsoFoAYsnId87YIfeiXJP160lgmg&s"
+                    alt="">
+            </div>
+
+            <ul id="main-menu">
+                <li>
+                    <a href="">mens</a>
+                    <div class="mega-menu">
+                        <div>
+                            <h4>mens suit</h4>
+                            <ul>
+
+                                <li>
+                                    <a href="about.html">jodhpuri suits</a>
+                                </li>
+                                <li>
+                                    <a href="about.html">tuxedo suits</a>
+                                </li>
+                                <li>
+                                    <a href="about.html">partywear suits</a>
+                                </li>
+
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>sherwanis</h4>
+                            <ul>
+
+                                <li>
+                                    <a href="about.html">wedding sherwani</a>
+                                </li>
+                                <li>
+                                    <a href="about.html">mens indowestern</a>
+                                </li>
+                                <li>
+                                    <a href="about.html">partywear suits</a>
+                                </li>
+
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>neharu jacket</h4>
+                            <ul>
+
+                                <li>
+                                    <a href="about.html">inaayat jacket</a>
+                                </li>
+                                <li>
+                                    <a href="about.html">shibbu jacket</a>
+                                </li>
+                                <li>
+                                    <a href="about.html">aadil jacket</a>
+                                </li>
+
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>shirts</h4>
+                            <ul>
+
+                                <li>
+                                    <a href="about.html">dress shirts</a>
+                                </li>
+                                <li>
+                                    <a href="about.html">hunting shirts</a>
+                                </li>
+                                <li>
+                                    <a href="about.html">nehru shirts</a>
+                                </li>
+
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li>
+                    <a href="">womens</a>
+                    <div class="mega-menu">
+                        <div>
+                            <h4>mens suit</h4>
+                            <ul>
+
+                                <li>
+                                    <a href="">jodhpuri suits</a>
+                                </li>
+                                <li>
+                                    <a href="">tuxedo suits</a>
+                                </li>
+                                <li>
+                                    <a href="">partywear suits</a>
+                                </li>
+
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>sherwanis</h4>
+                            <ul>
+
+                                <li>
+                                    <a href="">wedding sherwani</a>
+                                </li>
+                                <li>
+                                    <a href="">mens indowestern</a>
+                                </li>
+                                <li>
+                                    <a href="">partywear suits</a>
+                                </li>
+
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>neharu jacket</h4>
+                            <ul>
+
+                                <li>
+                                    <a href="">inaayat jacket</a>
+                                </li>
+                                <li>
+                                    <a href="">shibbu jacket</a>
+                                </li>
+                                <li>
+                                    <a href="">aadil jacket</a>
+                                </li>
+
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>shirts</h4>
+                            <ul>
+
+                                <li>
+                                    <a href="">dress shirts</a>
+                                </li>
+                                <li>
+                                    <a href="">hunting shirts</a>
+                                </li>
+                                <li>
+                                    <a href="">nehru shirts</a>
+                                </li>
+
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li>
+                    <a href="">kids</a>
+                    <div class="mega-menu">
+                        <div>
+                            <h4>mens suit</h4>
+                            <ul>
+
+                                <li>
+                                    <a href="">jodhpuri suits</a>
+                                </li>
+                                <li>
+                                    <a href="">tuxedo suits</a>
+                                </li>
+                                <li>
+                                    <a href="">partywear suits</a>
+                                </li>
+
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>sherwanis</h4>
+                            <ul>
+
+                                <li>
+                                    <a href="">wedding sherwani</a>
+                                </li>
+                                <li>
+                                    <a href="">mens indowestern</a>
+                                </li>
+                                <li>
+                                    <a href="">partywear suits</a>
+                                </li>
+
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>neharu jacket</h4>
+                            <ul>
+
+                                <li>
+                                    <a href="">inaayat jacket</a>
+                                </li>
+                                <li>
+                                    <a href="">shibbu jacket</a>
+                                </li>
+                                <li>
+                                    <a href="">aadil jacket</a>
+                                </li>
+
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>shirts</h4>
+                            <ul>
+
+                                <li>
+                                    <a href="">dress shirts</a>
+                                </li>
+                                <li>
+                                    <a href="">hunting shirts</a>
+                                </li>
+                                <li>
+                                    <a href="">nehru shirts</a>
+                                </li>
+
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+
+    </section>
+</body>
+
+</html>
